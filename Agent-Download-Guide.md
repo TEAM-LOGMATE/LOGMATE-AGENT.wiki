@@ -3,7 +3,7 @@
 
 아래 링크에서 최신 버전의 LogMate Agent를 다운로드하세요.
 
-LOGMATE-AGENT V1.0.0 [**[Download Latest Release](https://github.com/TEAM-LOGMATE/.github/blob/main/LOGMATE-AGENT-1.0.0.jar)**]
+LOGMATE-AGENT V1.0.0 [**[Download Latest Release](https://github.com/TEAM-LOGMATE/LOGMATE-AGENT/releases/download/v1.0.0/LOGMATE-AGENT-1.0.0.jar)**]
 
 > 배포 파일명 예시
 > 
