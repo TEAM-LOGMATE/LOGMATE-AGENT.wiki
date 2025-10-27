@@ -57,8 +57,8 @@ java -jar LOGMATE-AGENT-1.0.0.jar --agentId=f78d3220-e933-4805-bf0f-d1270083fe9e
 | 옵션 | 설명 |
 | --- | --- |
 | `--agentId` | 서버에 등록된 Agent의 고유 ID (UUID) |
-| `--email` | 인증용 사용자 이메일 |
-| `--password` | 인증용 사용자 비밀번호 |
+| `--email` | 사용자 이메일 |
+| `--password` | 사용자 비밀번호 |
 
 > 이메일/비밀번호는 API 서버에서 발급받은 Agent 계정 정보와 일치해야 합니다.
 >
