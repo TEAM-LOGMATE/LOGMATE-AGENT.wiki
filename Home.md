@@ -4,4 +4,4 @@ Welcome to the LOGMATE-AGENT wiki!
 * [LogPipline Guide](https://github.com/TEAM-LOGMATE/LOGMATE-AGENT/wiki/LogPipeline-Development-Guide)
 
 2. Download Guide
-* [Dwonload Guide](https://github.com/TEAM-LOGMATE/LOGMATE-AGENT/wiki/Agent-Download-Guide)
+* [Download Guide](https://github.com/TEAM-LOGMATE/LOGMATE-AGENT/wiki/Agent-Download-Guide)
